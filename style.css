@@ -1,83 +1,157 @@
-header{
-   background-color: rgb(64, 95, 233);
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
- header h1{
-    position: relative;
-    padding: 4%;
-    margin: 0%;
-    border: 4%;
-    align-items: center;
-    justify-content: center;
+
+/* Style général du corps */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header */
+header {
+    background-color: #fff;
     text-align: center;
- }
- .h1{
-    position: relative;
-    justify-content: center;
-    align-items: center;
-    margin: 10%;
-    padding: 4%;
- }
-
-
- #footer {
-background-color: #383848;
-text-align: center;
-color: #fff;
-padding: 15px 0;
-font-size: 14px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
 }
 
-/* Footer End */
+header h1 {
+    font-size: 2.5em;
+    color: #4CAF50; /* Vert doux */
+}
 
-/* Responsiveness */
-/* Medium Screen + Tablet */
+header p {
+    font-style: italic;
+    color: #777;
+}
+
+/* Sections */
 main {
-padding: 10px;
-margin: 20px;
-.banner-card {
-position: relative; 
-text-align: center;
-display: flex;
-justify-content: center;
-align-items: center;
-}
-.banner-card img {
-   width: 100%;
-   height: auto;
-   display: block;
-   border-radius: 10px;
+    text-align: center;
 }
 
-.banner-text {
-   position: absolute;
-   top: 50%;
-   left: 50%;
-   transform: translate(-50%, -50%);
-   text-align: center;
-   color: white;
-   background-color: rgba(0, 0, 0, 0.5); /* Fond semi-transparent */
-   padding: 20px;
-   border-radius: 10px;
+section {
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 40px 20px;
 }
 
-.banner-text h1 {
-   font-size: 30px;
-   margin-bottom: 10px;
+section:last-of-type {
+    margin-bottom: 0;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h3 {
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Section Présentation */
+#presentation .product-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    max-height: 300px;
+}
+
+#presentation ul {
+    list-style: none;
+    padding: 0;
+    display: inline-block;
+    text-align: left;
+}
+
+#presentation ul li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+/* Section Témoignage */
+#temoignage {
+    background-color: #f4f4f4;
+}
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+    max-width: 700px;
+    margin: 0 auto;
+    border-left: 3px solid #4CAF50;
+    padding-left: 20px;
+}
+
+blockquote footer {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+    text-align: right;
+}
+
+/* Section CTA */
+#cta {
+    background-color: #4CAF50; /* Vert doux */
+    color: #fff;
+}
+
+#cta h2 {
+    color: #fff;
 }
 
 button {
-   background-color: blue;
-   cursor: pointer;
-   color: white;
-   padding: 15px 25px;
-   border: none;
-   font-size: 15px;
-   border-radius: 10px;
-   transition: 0.3s;
+    background-color: #fff;
+    color: #4CAF50;
+    border: 2px solid #fff;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 button:hover {
-   background-color: darkblue;
-   transform: scale(1.1);
+    background-color: #f1f1f1;
+    color: #3e8e41;
 }
 
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #333;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.5em;
+    }
+    .container {
+        width: 95%;
+    }
+}
